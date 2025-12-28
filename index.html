@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Meteorológico</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo" id="logo">🌦️</div>
+    <h1>Estación Meteorológica</h1>
+</header>
+
+<main class="container">
+
+    <!-- Mascota -->
+    <div class="mascot">
+        <div class="mascot-face">☀️</div>
+        <p class="mascot-text">Hola, el clima está bajo control 🌍</p>
+    </div>
+
+    <!-- Variables meteorológicas -->
+    <section class="cards">
+        <div class="card">
+            <h3>🌡️ Temperatura</h3>
+            <p id="temp">-- °C</p>
+        </div>
+
+        <div class="card">
+            <h3>💧 Humedad</h3>
+            <p id="hum">-- %</p>
+        </div>
+
+        <div class="card">
+            <h3>🌬️ Viento</h3>
+            <p id="wind">-- km/h</p>
+        </div>
+
+        <div class="card">
+            <h3>☀️ Radiación UV</h3>
+            <p id="uv">--</p>
+        </div>
+
+        <div class="card">
+            <h3>🌧️ Presión</h3>
+            <p id="press">-- hPa</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Monitoreo meteorológico • Datos simulados</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
